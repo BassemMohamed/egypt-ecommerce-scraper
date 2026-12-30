@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Drivers (not portable)
+chromedriver.exe
+chromedriver
+geckodriver.exe
+
+# Database and large data
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep only one sample CSV, ignore the rest if needed
+# products_laptop.csv
+# products_legging.csv
+# products_phone.csv
+# products_phones.csv
+# products_tv.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
